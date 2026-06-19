@@ -1,0 +1,10 @@
+# Peptide with a bioorthogonal handle for labeling
+title CLICK-READY PEPTIDE
+default extended
+res ace
+res leu
+res paz        # p-azido-phenylalanine for click chemistry [cite: 148, 149]
+res lys
+res ppa        # p-propargyloxy-phenylalanine alkyne handle [cite: 154]
+res gly
+res nh2

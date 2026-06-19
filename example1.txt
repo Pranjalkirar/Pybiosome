@@ -1,0 +1,12 @@
+# Sample command file for a mixed-structure peptide
+title HELIX-SHEET CHIMERA
+res ace
+res ala phi -57.0 psi -47.0
+res arg phi -57.0 psi -47.0
+res asn phi -57.0 psi -47.0
+res asp phi -57.0 psi -47.0
+res gly phi -139.0 psi 135.0
+res cys phi -139.0 psi 135.0
+res gln phi -139.0 psi 135.0
+res glu phi -139.0 psi 135.0
+res nme

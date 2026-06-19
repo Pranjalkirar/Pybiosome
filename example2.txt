@@ -1,0 +1,10 @@
+# Building a post-translationally modified signaling peptide
+title SIGNALING PEPTIDE WITH PTMs
+default helix
+res ace
+res arg
+res sep        # Phosphoserine from Category 1 [cite: 86]
+res aly        # Acetyl-lysine from Category 1 [cite: 101]
+res ptr        # Phosphotyrosine from Category 1 [cite: 95]
+res m3l        # Tri-methyl-lysine from Category 1 [cite: 118]
+res nme
